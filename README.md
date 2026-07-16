@@ -387,9 +387,8 @@ JarvisAI é licenciado sob a **MIT License**. Você é livre para usar, modifica
 
 ### Criadores
 
-- **[Seu Nome]** - Idealizador e desenvolvedor principal
+- **Filipe Amancio** - Idealizador e desenvolvedor principal
 
-### Colaboradores
 
 - Agradecimentos especiais à comunidade Python
 - Inspirado em JARVIS (Marvel)
@@ -419,10 +418,10 @@ Se encontrar problemas, reporte em [Issues](https://github.com/seu-usuario/jarvi
 
 ## 📞 Suporte e Contato
 
-- 💬 **Discussões**: [GitHub Discussions](https://github.com/seu-usuario/jarvis-ai/discussions)
-- 🐛 **Bugs**: [Issue Tracker](https://github.com/seu-usuario/jarvis-ai/issues)
-- 💌 **Email**: seu-email@example.com
-- 🐦 **Twitter**: [@seu-twitter](https://twitter.com/seu-usuario)
+- 💬 **Discussões**: [GitHub Discussions](https://github.com/filipe-amancio/jarvis-ai/discussions)
+- 🐛 **Bugs**: [Issue Tracker](https://github.com/filipe-amancio/jarvis-ai/issues)
+- 💌 **Email**: amanciofilipe0906@gmail.com
+
 
 ---
 
