@@ -1,445 +1,234 @@
 # 🤖 JarvisAI
 
-> **Um agente IA local, inteligente e seguro que conversa, pensa e age.**
+> **Um agente de inteligência artificial local, open source e orientado a ferramentas, desenvolvido para compreender, planejar e executar tarefas reais de forma segura e transparente.**
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento%20ativo-blue?style=flat-square)
-![Versão](https://img.shields.io/badge/versão-5.1-brightgreen?style=flat-square)
-![Python](https://img.shields.io/badge/python-3.8%2B-blue?style=flat-square)
-![Licença](https://img.shields.io/badge/licença-MIT-green?style=flat-square)
-
----
-
-## 📖 Apresentação
-
-**JarvisAI** é um agente de inteligência artificial local que funciona como um assistente inteligente e seguro para seu computador. Inspirado no JARVIS do Homem de Ferro, ele combina processamento de linguagem natural com execução de ações reais em seu sistema de forma segura e controlada.
-
-Diferente de chatbots comuns, JarvisAI:
-- 🧠 **Pensa e planeja**: Utiliza um loop completo IA → Ferramenta → IA
-- 🔒 **É seguro**: Pede autorização antes de executar ações sensíveis
-- 💾 **Tem memória**: Mantém contexto persistente do seu projeto
-- 🛠️ **Executa ações reais**: Gerencia arquivos, pastas e comandos
-- 🚀 **É rápido**: Roda localmente com modelos pequenos eficientes
-- 📍 **Tem autonomia**: Analisa o próprio projeto e toma decisões
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-blue)
+![Versão](https://img.shields.io/badge/version-v5.1-green)
+![Python](https://img.shields.io/badge/python-3.10+-blue)
+![Licença](https://img.shields.io/badge/license-MIT-success)
 
 ---
 
-## ⚡ Status Atual (V5.1)
+# Sobre o projeto
 
-### ✅ Núcleo Implementado
+O **JarvisAI** é um projeto open source desenvolvido com o objetivo de criar um agente de inteligência artificial pessoal executado totalmente de forma local.
 
-| Componente | Status | Descrição |
-|-----------|--------|-----------|
-| **Loop IA → Ferramenta → IA** | ✅ | Sistema de decisão circulante completo |
-| **JSON de Decisão** | ✅ | Estruturação inteligente de decisões |
-| **Memória de Projeto** | ✅ | Contexto persistente entre sessões |
-| **Comando `/analisar`** | ✅ | Auto-análise do projeto em tempo real |
-| **Execução Segura** | ✅ | Validação e autorização de ações |
+Diferente de um chatbot tradicional, o JarvisAI utiliza um modelo de linguagem (LLM) apenas como parte do sistema. O núcleo do projeto é responsável por interpretar solicitações, utilizar ferramentas reais, manter memória de contexto e executar tarefas de forma segura.
 
-### ✅ Ferramentas Disponíveis
-
-```
-listar_pasta           Listar conteúdo de diretórios
-ler_arquivo            Ler e analisar arquivos
-verificar_caminho      Validar paths do sistema
-criar_pasta            Criar novos diretórios
-executar_comando       Rodar comandos do terminal
-escrever_arquivo ⭐    Criar e modificar arquivos (estrela!)
-```
-
-### 🎯 Funcionalidades Principais
-
-- ✅ Conversa natural usando LLM local (Ollama, LocalAI, etc.)
-- ✅ Memória persistente de contexto e histórico
-- ✅ Auto-análise inteligente do projeto com `/analisar`
-- ✅ Execução de ferramentas com confirmação prévia
-- ✅ Gerenciamento seguro de arquivos e pastas
-- ✅ Logging detalhado de todas as operações
-- ✅ Interface interativa e responsiva
-- ✅ Tratamento robusto de erros
+Nosso objetivo é construir um agente capaz de auxiliar no desenvolvimento de software, automatizar tarefas e evoluir continuamente mantendo o usuário no controle.
 
 ---
 
-## 🏗️ Arquitetura Implementada
+# Estado atual do projeto
 
-### Diagrama do Sistema
+> **Status:** Em desenvolvimento ativo.
 
-```
-┌─────────────────────────────────────────────────────┐
-│                   JarvisAI V5.1                      │
-├─────────────────────────────────────────────────────┤
-│                                                       │
-│  ┌──────────────┐      ┌──────────────┐             │
-│  │   Interface  │      │   LLM Local  │             │
-│  │  (Terminal)  │◄────►│  (Ollama)    │             │
-│  └──────────────┘      └──────────────┘             │
-│         ▲                                             │
-│         │                                             │
-│  ┌──────┴────────────────────────────┐              │
-│  │                                    │              │
-│  │  🧠 Loop de Decisão Inteligente    │              │
-│  │  IA → JSON → Ferramentas → IA     │              │
-│  │                                    │              │
-│  └──────┬────────────────────────────┘              │
-│         │                                             │
-│  ┌──────▼─────────────────────────────┐             │
-│  │   📦 Ferramentas (6 disponíveis)    │             │
-│  ├────────────────────────────────────┤             │
-│  │ • listar_pasta                      │             │
-│  │ • ler_arquivo                       │             │
-│  │ • escrever_arquivo ⭐               │             │
-│  │ • criar_pasta                       │             │
-│  │ • executar_comando                  │             │
-│  │ • verificar_caminho                 │             │
-│  └────────────────────────────────────┘             │
-│                                                       │
-│  ┌─────────────────────────────────────┐            │
-│  │  💾 Memória Persistente              │            │
-│  │  • Contexto do Projeto               │            │
-│  │  • Histórico de Conversas            │            │
-│  │  • Estados e Configurações           │            │
-│  └─────────────────────────────────────┘            │
-│                                                       │
-└─────────────────────────────────────────────────────┘
-```
+Atualmente o projeto possui:
 
-### Fluxo de Execução
+- Conversação utilizando LLM local.
+- Memória persistente de projeto.
+- Sistema de ferramentas.
+- Execução segura com confirmação.
+- Manipulação de arquivos e diretórios.
+- Execução de comandos do sistema.
+- Editor Seguro com criação automática de backup.
+- Comandos internos de gerenciamento.
 
-1. **Entrada**: Usuário envia comando ou pergunta
-2. **Análise**: LLM processa e gera JSON de decisão
-3. **Validação**: Sistema verifica se precisa executar ferramentas
-4. **Confirmação**: Solicita autorização para ações sensíveis
-5. **Execução**: Executa ferramenta solicitada
-6. **Feedback**: Retorna resultado ao LLM
-7. **Resposta**: LLM formata resposta final ao usuário
-8. **Memória**: Atualiza contexto persistente
+Todas essas funcionalidades encontram-se operacionais e em evolução contínua.
 
 ---
 
-## 💡 Tecnologias Utilizadas
+# Filosofia
 
-### Backend
-- **Python 3.8+** - Linguagem principal
-- **Ollama / LocalAI** - LLM local (Mistral, Llama2, etc.)
-- **JSON** - Estruturação de decisões
-- **SQLite** - Memória persistente
-- **subprocess** - Execução segura de comandos
+O JarvisAI foi criado seguindo alguns princípios fundamentais.
 
-### Desenvolvimento
-- **Type Hints** - Tipagem estática
-- **Logging** - Rastreamento de operações
-- **unittest** - Testes automatizados
-- **Git** - Versionamento
+- Segurança acima da autonomia.
+- Transparência em todas as ações.
+- Execução local sempre que possível.
+- Código aberto.
+- Evolução incremental.
+- Arquitetura modular.
+- Memória para auxiliar, nunca para substituir o usuário.
 
 ---
 
-## 📁 Estrutura do Projeto
+# Arquitetura
 
-```
-jarvis-ai/
-├── main.py                 # Ponto de entrada principal
-├── config.py               # Configurações do projeto
-├── requirements.txt        # Dependências Python
-├── README.md               # Este arquivo
-├── LICENSE                 # Licença MIT
-│
-├── core/
-│   ├── __init__.py
-│   ├── agent.py            # Classe principal do agente
-│   ├── llm_interface.py    # Integração com LLM local
-│   ├── decision_engine.py  # Engine de decisão (JSON)
-│   └── memory.py           # Sistema de memória persistente
-│
-├── tools/
-│   ├── __init__.py
-│   ├── file_tools.py       # listar_pasta, ler_arquivo, escrever_arquivo
-│   ├── directory_tools.py  # criar_pasta, verificar_caminho
-│   ├── system_tools.py     # executar_comando
-│   └── tool_registry.py    # Registro de todas as ferramentas
-│
-├── utils/
-│   ├── __init__.py
-│   ├── logger.py           # Sistema de logging
-│   ├── security.py         # Validações de segurança
-│   ├── validators.py       # Validadores gerais
-│   └── helpers.py          # Funções auxiliares
-│
-├── memory/
-│   ├── __init__.py
-│   ├── context.py          # Gerenciamento de contexto
-│   ├── history.py          # Histórico de conversas
-│   └── db.py               # Operações de banco de dados
-│
-├── tests/
-│   ├── __init__.py
-│   ├── test_agent.py
-│   ├── test_tools.py
-│   ├── test_memory.py
-│   └── test_security.py
-│
-└── docs/
-    ├── ARCHITECTURE.md     # Documentação técnica detalhada
-    ├── TOOLS.md            # Guia de ferramentas
-    ├── API.md              # Referência da API
-    └── EXAMPLES.md         # Exemplos de uso
+O fluxo atual do sistema pode ser resumido da seguinte forma:
+
+Usuário
+
+↓
+
+Jarvis Core
+
+↓
+
+LLM Local
+
+↓
+
+Ferramentas
+
+↓
+
+Resultado
+
+↓
+
+Resposta ao usuário
+
+---
+
+# Tecnologias
+
+- Python
+- Ollama
+- Modelos LLM locais
+- JSON
+- Git
+
+---
+
+# Estrutura atual
+
+```text
+JarvisAI/
+├── jarvis.py
+├── ferramentas/
+├── memoria/
+├── config/
+├── docs/
+├── README.md
+├── CHANGELOG.md
+├── ROADMAP.md
+└── LICENSE
 ```
 
 ---
 
-## 🚀 Instalação e Execução
+# Instalação
 
-### Pré-requisitos
-
-- **Python 3.8+** instalado
-- **Ollama** ou **LocalAI** instalado e rodando localmente
-- **Git** (opcional, para clonar o repositório)
-
-### Passo 1: Clonar o Repositório
+Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/jarvis-ai.git
-cd jarvis-ai
+git clone https://github.com/SEU_USUARIO/JarvisAI.git
 ```
 
-### Passo 2: Criar Ambiente Virtual
+Entre na pasta:
 
 ```bash
-# Linux/macOS
-python3 -m venv venv
-source venv/bin/activate
-
-# Windows
-python -m venv venv
-venv\Scripts\activate
+cd JarvisAI
 ```
 
-### Passo 3: Instalar Dependências
+Crie o ambiente virtual:
+
+```bash
+python -m venv .venv
+```
+
+Ative o ambiente:
+
+Windows
+
+```bash
+.venv\Scripts\activate
+```
+
+Linux/macOS
+
+```bash
+source .venv/bin/activate
+```
+
+Instale as dependências:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Passo 4: Configurar o Projeto
-
-Edite o arquivo `config.py` com suas preferências:
-
-```python
-# config.py
-LLM_API_URL = "http://localhost:11434"  # URL do Ollama
-LLM_MODEL = "mistral"                   # Modelo a usar
-MEMORY_DB_PATH = "./memory/jarvis.db"   # Banco de dados
-LOG_LEVEL = "INFO"                      # Nível de logging
-```
-
-### Passo 5: Executar JarvisAI
+Execute:
 
 ```bash
-python main.py
-```
-
-Você verá:
-
-```
-🤖 JarvisAI V5.1 iniciado com sucesso!
-🧠 Conectado a: Mistral (Ollama)
-💾 Memória carregada
-➜ Pronto para conversar...
-
-Você: /help
-```
-
-### Comandos Principais
-
-```
-/help              Mostrar ajuda completa
-/analisar          Analisar o projeto atual
-/status            Ver status do sistema
-/limpar            Limpar histórico
-/sair              Encerrar
+python jarvis.py
 ```
 
 ---
 
-## 🤝 Como Contribuir
+# Roadmap
 
-Adoramos contribuições! Se você quer ajudar a melhorar JarvisAI, aqui está como:
+## V5.2
 
-### 1. Fork o Repositório
+- Registro de Ferramentas
+- Sistema de Permissões
+- Identidade do Jarvis
 
-```bash
-# Clique no botão "Fork" no GitHub
-```
+## V5.3
 
-### 2. Clone Seu Fork
+- Histórico operacional
+- Memória inteligente
 
-```bash
-git clone https://github.com/seu-usuario/jarvis-ai.git
-cd jarvis-ai
-```
+## V6
 
-### 3. Crie uma Branch para Sua Feature
+- Planejamento de tarefas
+- Execução de fluxos completos
 
-```bash
-git checkout -b feature/sua-feature-incrível
-# ou para correções de bugs
-git checkout -b bugfix/descrição-do-bug
-```
+## V7
 
-### 4. Faça Suas Alterações
+- Agente de desenvolvimento
 
-```bash
-# Edite os arquivos necessários
-# Adicione testes se aplicável
-```
+## V8
 
-### 5. Teste Suas Mudanças
-
-```bash
-python -m pytest tests/
-```
-
-### 6. Commit e Push
-
-```bash
-git add .
-git commit -m "feat: descrição clara da mudança"
-git push origin feature/sua-feature-incrível
-```
-
-### 7. Abra um Pull Request
-
-No GitHub, clique em "Compare & pull request" e descreva suas mudanças detalhadamente.
-
-### Diretrizes de Contribuição
-
-- ✅ Siga o padrão de código PEP 8
-- ✅ Adicione testes para novas funcionalidades
-- ✅ Atualize documentação se necessário
-- ✅ Escreva commits descritivos em português
-- ✅ Sempre crie uma branch nova para cada feature/fix
-- ❌ Nunca altere a versão diretamente (será feito na release)
+- Agente pessoal de IA
 
 ---
 
-## 🗺️ Roadmap
+# Documentação
 
-### Fase 1 (V5.1) ✅ **ATUAL**
-- [x] Loop IA → Ferramenta → IA completo
-- [x] 6 ferramentas core implementadas
-- [x] Memória persistente
-- [x] Sistema de autorização
-- [x] Execução segura
+A documentação completa encontra-se na pasta **docs/**.
 
-### Fase 2 (V6.0) 🔜 **PRÓXIMO**
-- [ ] Interface Web (Dashboard)
-- [ ] Suporte a múltiplos modelos simultaneamente
-- [ ] Sistema de plugins customizáveis
-- [ ] Integração com APIs externas
-- [ ] Análise de performance
-- [ ] Testes e CI/CD completos
+Ela será organizada em documentos independentes.
 
-### Fase 3 (V7.0) 📅 **FUTURO**
-- [ ] Aprendizado adaptativo
-- [ ] Suporte a múltiplos idiomas
-- [ ] Sincronização em nuvem
-- [ ] Marketplace de plugins
-- [ ] Integração com IDEs
-- [ ] Modo colaborativo
-
-### Fase 4+ (V8.0+) 🚀 **Longo Prazo**
-- [ ] Agentes especializados
-- [ ] Automação avançada
-- [ ] Capacidades de IA multimodal
-- [ ] Integração com mais ferramentas
-- [ ] Escalabilidade empresarial
+- PROJECT.md
+- ARCHITECTURE.md
+- PHILOSOPHY.md
+- DEVELOPMENT.md
+- MEMORY.md
+- TOOLS.md
+- SECURITY.md
 
 ---
 
-## 🎯 Filosofia do Projeto
+# Contribuindo
 
-JarvisAI é construído sobre alguns princípios fundamentais:
+O projeto encontra-se em desenvolvimento ativo.
 
-### **1. Segurança em Primeiro Lugar**
-Nenhuma ação sensível é executada sem confirmação explícita do usuário. Transparência total de operações.
+Sugestões, melhorias e correções são bem-vindas.
 
-### **2. Execução Local**
-Privacidade garantida: todos os dados e processamento ficam em sua máquina. Sem envio para nuvem.
-
-### **3. Simplicidade Poderosa**
-Interface simples, mas motor poderoso. Fácil para iniciantes, flexível para especialistas.
-
-### **4. Código Aberto**
-Comunidade é fundamental. Código transparente e modificável por todos.
-
-### **5. Evolução Contínua**
-Feedback dos usuários guia o desenvolvimento. Melhorias incrementais e planejadas.
+Consulte o arquivo **CONTRIBUTING.md** para conhecer o fluxo de contribuição.
 
 ---
 
-## 📄 Licença
+# Licença
 
-JarvisAI é licenciado sob a **MIT License**. Você é livre para usar, modificar e distribuir este software, desde que inclua uma cópia da licença e atribuição.
+Este projeto está licenciado sob a licença MIT.
 
-[Ver LICENSE completa](./LICENSE)
-
----
-
-## 🙏 Créditos
-
-### Criadores
-
-- **Filipe Amancio** - Idealizador e desenvolvedor principal
-
-
-- Agradecimentos especiais à comunidade Python
-- Inspirado em JARVIS (Marvel)
-- Tecnologia de LLM por Ollama e comunidade open-source
-
-### Reconhecimentos
-
-- 🙌 Comunidade Python Brasil
-- 🙌 Projeto Ollama
-- 🙌 Comunidade de IA Open-Source
+Consulte o arquivo LICENSE.
 
 ---
 
-## ⚠️ Status: Em Desenvolvimento Ativo
+# Aviso
 
-**🚨 IMPORTANTE:** JarvisAI está em **desenvolvimento ativo e contínuo**. Isso significa:
+Este projeto ainda está em desenvolvimento.
 
-- ✅ Novas funcionalidades sendo adicionadas regularmente
-- ✅ Bugs podem ser descobertos e corrigidos rapidamente
-- ✅ A API pode sofrer mudanças entre versões
-- ⚠️ Use em produção com cuidado (faça testes primeiro!)
-- 📝 Sempre consulte o CHANGELOG para mudanças recentes
+Novas funcionalidades são adicionadas continuamente e algumas estruturas poderão ser modificadas durante a evolução da arquitetura.
 
-Se encontrar problemas, reporte em [Issues](https://github.com/seu-usuario/jarvis-ai/issues).
+Nosso compromisso é manter a compatibilidade sempre que possível e documentar todas as mudanças importantes no CHANGELOG.
 
 ---
 
-## 📞 Suporte e Contato
+# Nossa visão
 
-- 💬 **Discussões**: [GitHub Discussions](https://github.com/filipe-amancio/jarvis-ai/discussions)
-- 🐛 **Bugs**: [Issue Tracker](https://github.com/filipe-amancio/jarvis-ai/issues)
-- 💌 **Email**: amanciofilipe0906@gmail.com
+Nosso objetivo não é criar apenas mais um chatbot.
 
-
----
-
-## 📊 Estatísticas do Projeto
-
-![GitHub stars](https://img.shields.io/github/stars/seu-usuario/jarvis-ai?style=social)
-![GitHub forks](https://img.shields.io/github/forks/seu-usuario/jarvis-ai?style=social)
-![GitHub issues](https://img.shields.io/github/issues/seu-usuario/jarvis-ai)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/seu-usuario/jarvis-ai)
-
----
-
-<div align="center">
-
-### ⭐ Se JarvisAI foi útil para você, considere dar uma estrela! ⭐
-
-**Feito com ❤️ em Python**
-
-[⬆ Voltar ao topo](#-jarvisai)
-
-</div>
+Queremos construir um verdadeiro **Agente de Inteligência Artificial Pessoal**, capaz de compreender projetos, manter contexto, utilizar ferramentas reais e trabalhar continuamente ao lado do usuário.
