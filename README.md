@@ -112,7 +112,7 @@ JarvisAI/
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU_USUARIO/JarvisAI.git
+git clone https://github.com/filipe-amancio/JarvisAI.git
 ```
 
 Entre na pasta:
